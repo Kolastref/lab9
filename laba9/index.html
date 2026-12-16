@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TurboFix Auto — автосервіс у Луцьку: діагностика, ремонт, шиномонтаж, прайс-лист, графік роботи та запис онлайн.">
+  <meta name="theme-color" content="#1d2733">
+  <title>TurboFix Auto — автосервіс у Луцьку (ПР №9)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#about">🔧 TurboFix Auto</a>
+      <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav class="nav-wrap" id="menu" aria-label="Головне меню">
+        <ul class="nav">
+          <li><a href="#about">Головна</a></li>
+          <li><a href="#services">Послуги</a></li>
+          <li><a href="#prices">Прайс</a></li>
+          <li><a href="#masters">Майстри</a></li>
+          <li><a href="#hours">Графік</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+        <button class="btn" id="theme-toggle" type="button">🌙 Темна тема</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h1>Автосервіс, якому довіряють</h1>
+            <p class="open-status" id="open-status">Перевіряємо графік…</p>
+            <p>Діагностика, ремонт і обслуговування авто в Луцьку. Чесні ціни, оригінальні запчастини та гарантія на всі роботи.</p>
+            <a class="btn" href="#contacts">Записатися на сервіс</a>
+          </div>
+          <picture>
+            <source media="(max-width: 767px)" srcset="img/hero-small.svg">
+            <img class="hero-art" src="img/hero-large.svg" srcset="img/hero-small.svg 600w, img/hero-large.svg 1200w" sizes="(max-width: 767px) 100vw, 480px" alt="Помаранчевий автомобіль на сервісі" width="1200" height="600">
+          </picture>
+        </div>
+        <div class="stats"><div class="stat"><b>12+</b><span>років на ринку</span></div><div class="stat"><b>8 000+</b><span>обслужених авто</span></div><div class="stat"><b>6 міс.</b><span>гарантія на роботи</span></div><div class="stat"><b>4</b><span>досвідчені майстри</span></div></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Наші послуги</h2>
+        <div class="filters" id="filters"></div>
+        <div class="services" id="services-grid"></div>
+        <div class="calc">
+          <h3>Калькулятор вартості</h3>
+          <p>Відмітьте потрібні послуги — і дізнайтеся орієнтовну суму.</p>
+          <p class="calc-total">Обрано: <b id="calc-count">0</b> · Разом: <b id="calc-sum">0</b> грн</p>
+          <button class="btn" id="calc-reset" type="button">Скинути</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="alt">
+      <div class="container">
+        <h2>Прайс-лист</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Таблиця"><table>
+          <thead><tr><th>Послуга</th><th>Категорія</th><th>Вартість роботи</th></tr></thead>
+          <tbody>
+            <tr><td>Комп'ютерна діагностика</td><td>Діагностика</td><td>від 400 грн</td></tr>
+            <tr><td>Діагностика ходової</td><td>Діагностика</td><td>від 300 грн</td></tr>
+            <tr><td>Заміна оливи і фільтрів</td><td>Обслуговування</td><td>від 500 грн</td></tr>
+            <tr><td>Заміна гальмівних колодок</td><td>Ремонт</td><td>від 700 грн</td></tr>
+            <tr><td>Заміна ременя ГРМ</td><td>Ремонт</td><td>від 2500 грн</td></tr>
+            <tr><td>Шиномонтаж (4 колеса)</td><td>Шини</td><td>від 800 грн</td></tr>
+            <tr><td>Розвал-сходження</td><td>Шини</td><td>від 900 грн</td></tr>
+            <tr><td>Ремонт електрики</td><td>Ремонт</td><td>від 600 грн</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">Ціни орієнтовні та залежать від марки й моделі автомобіля. Вартість запчастин не включено.</p>
+      </div>
+    </section>
+
+    <section id="masters">
+      <div class="container">
+        <h2>Наші майстри</h2>
+        <div class="masters">
+          <article class="master"><img src="img/m1.svg" alt="Андрій Коваль" width="400" height="400"><div class="master-body"><h3>Андрій Коваль</h3><p class="role">Майстер-моторист</p><p>Стаж 12 років</p><a href="tel:+380500000001">+38 (050) 000-00-01</a></div></article>
+          <article class="master"><img src="img/m2.svg" alt="Тарас Бондар" width="400" height="400"><div class="master-body"><h3>Тарас Бондар</h3><p class="role">Електрик-діагност</p><p>Стаж 9 років</p><a href="tel:+380500000002">+38 (050) 000-00-02</a></div></article>
+          <article class="master"><img src="img/m3.svg" alt="Максим Шевчук" width="400" height="400"><div class="master-body"><h3>Максим Шевчук</h3><p class="role">Ходова та гальма</p><p>Стаж 7 років</p><a href="tel:+380500000003">+38 (050) 000-00-03</a></div></article>
+          <article class="master"><img src="img/m4.svg" alt="Олег Мельник" width="400" height="400"><div class="master-body"><h3>Олег Мельник</h3><p class="role">Шиномонтаж і розвал</p><p>Стаж 5 років</p><a href="tel:+380500000004">+38 (050) 000-00-04</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="alt">
+      <div class="container">
+        <h2>Графік роботи</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Таблиця"><table class="hours">
+          <thead><tr><th>День</th><th>Години роботи</th></tr></thead>
+          <tbody>
+            <tr><td>Понеділок – П'ятниця</td><td>08:00 – 19:00</td></tr>
+            <tr><td>Субота</td><td>09:00 – 16:00</td></tr>
+            <tr><td>Неділя</td><td>Вихідний</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <div class="container">
+        <h2>Контакти</h2>
+        <div class="contacts-grid">
+          <div class="contact-info">
+            <p><b>Адреса:</b> м. Луцьк, вул. Прикладна, 12</p>
+            <p><b>Телефон:</b> <a href="tel:+380500000000">+38 (050) 000-00-00</a></p>
+            <p><b>E-mail:</b> <a href="mailto:info@turbofix.example">info@turbofix.example</a></p>
+            <p><b>Telegram:</b> <a href="#contacts">@turbofix_auto</a></p>
+          </div>
+          <form id="booking" class="booking" novalidate>
+            <h3>Запис на сервіс</h3>
+            <label for="name">Ім'я</label>
+            <input id="name" type="text" autocomplete="name" placeholder="Ваше ім'я">
+            <label for="phone">Телефон</label>
+            <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0501234567" maxlength="10">
+            <label for="service">Послуга</label>
+            <select id="service"></select>
+            <p class="error" id="form-error" hidden></p>
+            <button class="btn" type="submit">Записатися</button>
+          </form>
+          <iframe class="map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=25.30%2C50.73%2C25.36%2C50.77&layer=mapnik&marker=50.7472%2C25.3254" title="Карта проїзду до автосервісу"></iframe>
+        </div>
+      </div>
+    </section>
+    <section id="requests" class="alt">
+      <div class="container">
+        <h2>Ваші заявки</h2>
+        <ul id="requests-list" class="requests"><li class="empty">Заявок поки немає.</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <button id="to-top" class="to-top" type="button" hidden>↑</button>
+
+  <footer class="site-footer">
+    <div class="container">Практична робота №9 · Чеб Юра · ТФК ЛНТУ · 2026</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
